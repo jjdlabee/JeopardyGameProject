@@ -27,10 +27,14 @@ public class GameBoard {
         questions = new HashMap<>();
         for (int i = 0; i < categories.size(); i++) {
             indexes.put(categories.get(i).getName(), i);
+            System.out.println(categories.get(i).getName());
         }
         for (int i = 0; i < categories.get(0).getQuestions().size(); i++) {
             indexes.put(categories.get(0).getQuestions().get(i).getValue() + "", i);
             questions.put(categories.get(0).getQuestions().get(i).getValue(), categories.get(0).getQuestions().get(i).getQuestionText() + "");
+            System.out.println(categories.get(0).getQuestions().get(i).getValue());
+            System.out.println();
+            System.out.println(categories.get(0).getQuestions().get(i).getQuestionText());
         }
     }
 

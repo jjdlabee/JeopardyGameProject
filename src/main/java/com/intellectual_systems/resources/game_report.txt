@@ -1,0 +1,38 @@
+JEOPARDY PROGRAMMING GAME REPORT
+=================================
+
+Case ID: GAME001
+
+Players: john
+
+Gameplay Summary:
+-----------------
+
+Turn 1: john selected Functions for 300 pts 
+Question: What is the return type of int add(int a, int b)?
+Answer: none - Incorrect (+300 pts)
+Score after turn: john - 0
+
+Turn 2: john selected File Handling for 300 pts 
+Question: Which method opens a file in append mode?
+Answer: open('file.txt', ios::out) - Incorrect (+300 pts)
+Score after turn: john - 0
+
+Turn 3: john selected Control Structures for 200 pts 
+Question: What is the output of: if (5 > 10) cout << 'Hi'; else cout << 'Bye';
+Answer: Nothing - Incorrect (+200 pts)
+Score after turn: john - 0
+
+Turn 4: john selected Control Structures for 400 pts 
+Question: Which keyword exits a loop immediately?
+Answer: break - Correct (+400 pts)
+Score after turn: john - 400
+
+Turn 5: john selected Control Structures for 300 pts 
+Question: Which loop always executes at least once?
+Answer: if - Incorrect (+300 pts)
+Score after turn: john - 0
+
+
+Final Scores:
+john: 400

@@ -45,4 +45,20 @@ public class Question {
         return choices;
     }
 
+    public String toString(){
+        StringBuilder s = new StringBuilder();
+        s.append(questionText);
+        s.append("\n");
+        for (String choice : choices) {  
+            s.append(choice);
+            s.append("\n");
+        } 
+        s.append("Answer: " + answer);
+        s.append("\n");
+        s.append("Category: " + category);
+        s.append("\n");
+        s.append("Value: " + value);
+        
+        return s.toString();
+    }
 }

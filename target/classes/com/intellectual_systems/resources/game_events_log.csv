@@ -1,0 +1,23 @@
+Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result,Score_After_Turn
+GAME001,System,Start Game,2025-12-22T00:03:56,N/A,N/A,N/A,N/A,N/A
+GAME001,System,Load File,2025-12-22T00:04:01,N/A,N/A,N/A,N/A,N/A
+GAME001,System,Select Player Count,2025-12-22T00:05:03,null,0,1,N/A,0,
+GAME001,john,Enter Player Name,2025-12-22T00:05:03,null,0,john,N/A,0,
+GAME001,john,Select Category,2025-12-22T00:05:07,Functions,300,none,N/A,0,
+GAME001,john,Select Question,2025-12-22T00:05:08,Functions,300,none,N/A,0,
+GAME001,john,Answer Question,2025-12-22T00:06:04,Functions,300,none,N/A,0,
+GAME001,john,Select Category,2025-12-22T00:06:15,File Handling,300,open('file.txt', ios::out),N/A,0,
+GAME001,john,Select Question,2025-12-22T00:06:16,File Handling,300,open('file.txt', ios::out),N/A,0,
+GAME001,john,Answer Question,2025-12-22T00:09:37,File Handling,300,open('file.txt', ios::out),N/A,0,
+GAME001,john,Select Category,2025-12-22T00:09:49,Control Structures,200,Nothing,N/A,0,
+GAME001,john,Select Question,2025-12-22T00:09:51,Control Structures,200,Nothing,N/A,0,
+GAME001,john,Answer Question,2025-12-22T00:10:08,Control Structures,200,Nothing,N/A,0,
+GAME001,john,Select Category,2025-12-22T00:10:16,Control Structures,400,break,Correct,400,
+GAME001,john,Select Question,2025-12-22T00:10:19,Control Structures,400,break,Correct,400,
+GAME001,john,Answer Question,2025-12-22T00:10:34,Control Structures,400,break,Correct,400,
+GAME001,john,Select Category,2025-12-22T00:10:58,Control Structures,300,if,N/A,0,
+GAME001,john,Select Question,2025-12-22T00:11:02,Control Structures,300,if,N/A,0,
+GAME001,john,Answer Question,2025-12-22T00:11:18,Control Structures,300,if,N/A,0,
+GAME001,System,Generate Report,2025-12-22T00:11:30,N/A,N/A,N/A,N/A,N/A
+GAME001,System,Generate Event Log,2025-12-22T00:11:33,N/A,N/A,N/A,N/A,N/A
+GAME001,System,Exit Game,2025-12-22T00:11:33,N/A,N/A,N/A,N/A,N/A
